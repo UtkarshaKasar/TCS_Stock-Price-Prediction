@@ -1,0 +1,173 @@
+Page 1: Overview & Key Performance Indicators (KPIs)
+
+Purpose:
+Displays overall stock health and daily movement.
+
+What it shows:
+
+Latest closing price of TCS stock
+
+Day-to-day price change
+
+Percentage change
+
+Annualized volatility
+
+A snapshot of recent trading days (last 10 records)
+
+Visualization used:
+Stylized metric cards with numerical KPIs.
+These cards are designed with a dark-glass theme and bright-blue numbers for contrast.
+
+Page 2: Price Explorer & Candlestick Chart
+
+Purpose:
+Visualize price movement trends and market patterns.
+
+What it shows:
+
+Candlestick chart showing open, high, low, and close prices for each day.
+
+Allows users to explore how prices evolved over time.
+
+Visualization:
+Plotly Candlestick chart — interactive and zoomable.
+
+Page 3: Forecast & Uncertainty
+
+Purpose:
+Perform forecasting using four time series models.
+
+Models available:
+
+ARIMA (AutoRegressive Integrated Moving Average)
+
+SARIMA (Seasonal ARIMA)
+
+LSTM (Long Short-Term Memory Neural Network)
+
+Prophet (Additive Regression Model by Meta)
+
+What it shows:
+
+A line graph showing:
+
+Historical stock prices (blue line)
+
+Forecasted values (red dashed line)
+
+Users can select:
+
+Model type
+
+Forecast horizon (number of days)
+
+Visualization:
+Matplotlib line chart comparing historical and predicted trends.
+
+Page 4: Sentiment & News Impact (Placeholder)
+
+Purpose:
+Demonstrate sentiment’s effect on market price.
+
+What it shows:
+
+Simulated sentiment index (for demonstration)
+
+A line chart comparing sentiment with stock price
+
+(You can later replace this with real sentiment data or APIs.)
+
+Page 5: Volatility & Risk
+
+Purpose:
+Analyze financial risk and volatility of TCS stock.
+
+What it shows:
+
+Rolling 21-day volatility (standard deviation of returns)
+
+Historical 95% Value at Risk (VaR)
+
+Visualization:
+Line chart showing volatility trend
+Text summary for calculated risk metrics
+
+Page 6: Indicators Dashboard
+
+Purpose:
+Show popular technical indicators used in trading.
+
+Indicators used:
+
+SMA20 (Simple Moving Average – 20 days)
+
+EMA50 (Exponential Moving Average – 50 days)
+
+RSI14 (Relative Strength Index – 14 days)
+
+What it shows:
+
+Overlay chart of Close, SMA20, EMA50, and RSI14
+
+Helps traders identify buy/sell signals
+
+Page 7: Correlations & Market Structure
+
+Purpose:
+Visualize autocorrelation patterns to detect dependencies in price series.
+
+What it shows:
+
+Autocorrelation plot for TCS closing prices
+
+Visualization:
+Matplotlib autocorrelation chart — helps check if past values influence future prices.
+
+Page 8: Feature Importance & Explainability (Placeholder)
+
+Purpose:
+Illustrate feature importance for interpretability (demo).
+
+What it shows:
+
+Randomly simulated feature importance (Lag, MA20, Volatility, etc.)
+
+Bar chart showing how each feature might affect forecasts.
+
+(Placeholder — can be replaced with SHAP values in future)
+
+Page 9: Strategy Backtest & Performance
+
+Purpose:
+Simulate a basic trading strategy (Moving Average Crossover).
+
+What it shows:
+
+Fast (10-day) and Slow (50-day) moving averages
+
+Buy and Sell signals based on crossover
+
+Portfolio performance and final value
+
+Visualization:
+Line chart comparing stock price vs portfolio growth.
+
+Page 10: Interactive Explorer
+
+Purpose:
+Provide user control for custom forecasting.
+
+What it allows:
+
+Choose model (ARIMA, SARIMA, LSTM, Prophet)
+
+Select number of forecast days
+
+View forecast table and chart dynamically
+
+Visualization:
+
+DataFrame showing future predicted values
+
+Interactive line chart of predictions
